@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(./node_modules/.bin/tailwindcss init:*)",
+      "Bash(node -e \"console.log\\(require\\(''./node_modules/tailwindcss/package.json''\\).version\\)\")",
+      "Bash(npm run:*)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(node -e \"const pkg = require\\(''./node_modules/@vapi-ai/web/package.json''\\); console.log\\(''main:'', pkg.main, ''module:'', pkg.module, ''exports:'', JSON.stringify\\(pkg.exports\\)\\)\")",
+      "Bash(node -e \"try { require\\(''./node_modules/@vapi-ai/web/dist/vapi.js''\\); console.log\\(''OK''\\); } catch\\(e\\) { console.log\\(''ERROR:'', e.message\\); }\")",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(cmd.exe /c \"taskkill /F /IM node.exe\")",
+      "Bash(node -e \":*)",
+      "Bash(cmd.exe /c \"taskkill /F /IM node.exe 2>&1\")",
+      "Bash(curl -s http://localhost:4173/)",
+      "Bash(curl -s http://localhost:4173/assets/index-Bsk7qON7.js)",
+      "Bash(curl -s http://localhost:4173/assets/index-BEmVWxnN.css)",
+      "Bash(npx tsc:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3001)"
+    ]
+  }
+}
